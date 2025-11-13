@@ -19,7 +19,11 @@
     <link rel="stylesheet" href="{{ asset('bootstrap-5.3.8-dist/css/bootstrap.min.css') }}">
 
     {{-- Bisa tambah custom style manual --}}
-    <link rel="stylesheet" href="{{ asset('css/custom.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/main-beranda.css') }}">
+
+    {{-- link bootstrap icon --}}
+    <link rel="stylesheet" href="{{ asset('icons/bootstrap-icons.css') }}">
+
 </head>
 <body>
     {{-- Include komponen navbar --}}
